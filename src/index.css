@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+
+@keyframes marquee {
+  0% {
+    transform: translateX(5%);
+  }
+  100% {
+    transform: translateX(-30%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 5s linear infinite;
+}
